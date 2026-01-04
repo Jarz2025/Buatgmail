@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GmailMaker - Go to Web</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+        }
+        
+        body {
+            background: #000;
+            color: white;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+        }
+        
+        .container {
+            max-width: 800px;
+            padding: 40px;
+        }
+        
+        .logo {
+            font-size: 48px;
+            font-weight: bold;
+            margin-bottom: 30px;
+            color: #16a34a;
+        }
+        
+        .logo i {
+            color: #D14836;
+            margin-right: 10px;
+        }
+        
+        .title {
+            font-size: 32px;
+            margin-bottom: 10px;
+            font-weight: 300;
+        }
+        
+        .subtitle {
+            font-size: 18px;
+            color: #999;
+            margin-bottom: 50px;
+            max-width: 600px;
+        }
+        
+        .go-button {
+            display: inline-block;
+            background: #16a34a;
+            color: white;
+            font-size: 24px;
+            font-weight: bold;
+            padding: 25px 60px;
+            border-radius: 15px;
+            text-decoration: none;
+            margin: 30px 0;
+            border: 3px solid #16a34a;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(22, 163, 74, 0.3);
+        }
+        
+        .go-button:hover {
+            background: transparent;
+            color: #16a34a;
+            transform: translateY(-5px);
+            box-shadow: 0 15px 40px rgba(22, 163, 74, 0.4);
+        }
+        
+        .go-button i {
+            margin-left: 10px;
+        }
+        
+        .stats {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            margin-top: 50px;
+            flex-wrap: wrap;
+        }
+        
+        .stat-item {
+            text-align: center;
+        }
+        
+        .stat-number {
+            font-size: 32px;
+            font-weight: bold;
+            color: #16a34a;
+        }
+        
+        .stat-label {
+            font-size: 14px;
+            color: #999;
+            margin-top: 5px;
+        }
+        
+        .footer {
+            margin-top: 60px;
+            color: #666;
+            font-size: 14px;
+        }
+        
+        .url-display {
+            background: #111;
+            padding: 10px 20px;
+            border-radius: 8px;
+            margin-top: 20px;
+            display: inline-block;
+            border: 1px solid #333;
+        }
+        
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            
+            .logo {
+                font-size: 36px;
+            }
+            
+            .title {
+                font-size: 24px;
+            }
+            
+            .go-button {
+                font-size: 20px;
+                padding: 20px 40px;
+            }
+            
+            .stats {
+                gap: 20px;
+            }
+            
+            .stat-number {
+                font-size: 24px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="logo">
+            <i class="fa-solid fa-envelope"></i>GMAILMAKER
+        </div>
+        
+        <h1 class="title">Sistem Pembuatan Gmail Berbayar</h1>
+        <p class="subtitle">Dapatkan penghasilan dengan membuat akun Gmail. Sistem otomatis, pembayaran instan via GoPay/DANA</p>
+        
+        <div style="margin: 40px 0;">
+            <a href="https://spijiscanproject.my.id" class="go-button" target="_blank">
+                GO TO WEB
+                <i class="fa-solid fa-arrow-up-right-from-square"></i>
+            </a>
+        </div>
+        
+        <div class="url-display">
+            <i class="fa-solid fa-link"></i> spijiscanproject.my.id
+        </div>
+        
+        <div class="stats">
+            <div class="stat-item">
+                <div class="stat-number">Rp2,500</div>
+                <div class="stat-label">Per Gmail</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">24/7</div>
+                <div class="stat-label">Support</div>
+            </div>
+            <div class="stat-item">
+                <div class="stat-number">Instant</div>
+                <div class="stat-label">Payment</div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            © 2026 GmailMaker • Deployed on GitHub Pages
+            <div style="margin-top: 10px;">
+                <small>v2.0 • Premium System</small>
+            </div>
+        </div>
+    </div>
+    
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/js/all.min.js"></script>
+    <script>
+        // Auto redirect setelah 30 detik
+        setTimeout(function() {
+            window.location.href = "https://spijiscanproject.my.id";
+        }, 30000);
+        
+        // Klik di luar tombol juga redirect ke web
+        document.body.addEventListener('click', function(e) {
+            if (!e.target.closest('.go-button')) {
+                window.open('https://spijiscanproject.my.id', '_blank');
+            }
+        });
+    </script>
+</body>
+</html>
